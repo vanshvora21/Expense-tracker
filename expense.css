@@ -1,0 +1,22 @@
+.card-dashboard {
+    transition: transform 0.2s ease-in-out;
+}
+
+
+.card-dashboard:hover {
+    transform: translateY(-3px);
+}
+
+
+/* Ensure chart container has a maximum height to keep UI balanced */
+.chart-wrapper {
+    position: relative;
+    max-height: 320px;
+    width: 100%;
+}
+
+
+/* Make table rows look cleaner */
+.table th, .table td {
+    vertical-align: middle;
+}
